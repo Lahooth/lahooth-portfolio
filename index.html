@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lahooth Vashique Imrahn H | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <nav class="nav-bar" aria-label="Primary Navigation">
+      <a id="site-title" class="brand-logo" href="#home">H.L.V. Imrahn</a>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#testimonials">Feedback</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="nav-link" href="about.html">Interests Page</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="card hero-section">
+      <h1>Web Developer & E-Commerce Operations Specialist</h1>
+      <p class="hero-tagline">
+        Building clean, semantic, responsive interfaces with HTML5 and CSS3—submitted for the
+        Apexelement Solutions HTML/CSS Developer Trainee Program.
+      </p>
+      <a class="cta-btn" href="#projects">View Final Project</a>
+    </section>
+    <section id="about" class="card">
+      <h2>About & Profile Highlights</h2>
+      <p>
+        Engineering graduate with hands-on experience across web development, marketplace operations,
+        and Applied AI/ML studies.
+      </p>
+
+      <div class="two-col-grid">
+        <article class="sub-box">
+          <h3>Top 5 Hobbies</h3>
+          <ul>
+            <li>Cricket & match strategy</li>
+            <li>Pencil sketching & illustration</li>
+            <li>Building web & AI mini-tools</li>
+            <li>Short-film editing</li>
+            <li>Chess</li>
+          </ul>
+        </article>
+
+        <article class="sub-box">
+          <h3>Top 5 Goals</h3>
+          <ol>
+            <li>Ship accessible, fast front-end interfaces</li>
+            <li>Complete Applied AI/ML coursework</li>
+            <li>Grow digital storefronts & operations</li>
+            <li>Master modern JavaScript & React</li>
+            <li>Deliver reliable client outcomes</li>
+          </ol>
+        </article>
+      </div>
+
+      <h3>Weekly Study & Build Schedule</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Focus Area</th>
+              <th>Deliverable</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mon–Tue</td>
+              <td>Semantic HTML & Accessibility</td>
+              <td>Structured landmarks & forms</td>
+            </tr>
+            <tr>
+              <td>Wed–Thu</td>
+              <td>CSS Grid, Flexbox & Box Model</td>
+              <td>Responsive multi-device layout</td>
+            </tr>
+            <tr>
+              <td>Fri–Sat</td>
+              <td>QA, GitHub & Deployment</td>
+              <td>Live GitHub Pages / Netlify build</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Responsive Portfolio System</h3>
+          <p>Semantic HTML5 landmarks, mobile-first media queries, and keyboard-friendly focus states.</p>
+        </article>
+        <article class="project-card">
+          <h3>Product Landing Layout</h3>
+          <p>Box-model spacing, custom typography, CTA hierarchy, and card-based feature blocks.</p>
+        </article>
+        <article class="project-card">
+          <h3>Multi-Page Static Showcase</h3>
+          <p>Relative asset linking across <code>index.html</code> and <code>about.html</code> for zero-error hosting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="testimonials" class="card">
+      <h2>Program Readiness & Reviews</h2>
+      <div class="testimonials-flex">
+        <blockquote class="quote-card">
+          <p>“Clear section hierarchy and dependable attention to mobile spacing.”</p>
+          <footer>— Peer Review Note</footer>
+        </blockquote>
+        <blockquote class="quote-card">
+          <p>“Accessible labels, visible focus rings, and clean relative paths ready for hosting.”</p>
+          <footer>— QA Checklist</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="#" method="post" aria-label="Contact Form">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required />
+
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="lahoothsvks@gmail.com" required />
+
+        <label for="phone">Phone Number (Optional)</label>
+        <input id="phone" name="phone" type="tel" placeholder="+91 7010546280" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="border-top: 4px solid #ff6347;">
+    <p>Apexelement Solutions — HTML/CSS Developer Trainee Final Submission</p>
+    <div class="icon-row">
+      <a href="#home" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+      <a href="about.html" aria-label="Interests and about page"><i class="fas fa-user" aria-hidden="true"></i></a>
+      <a href="#contact" aria-label="Jump to contact form"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</body>
+</html> 
